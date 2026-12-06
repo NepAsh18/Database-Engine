@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Java
+*.class
+
+# Secrets
+.env
+application.properties
+application-*.properties
+
+# OS
+.DS_Store
+Thumbs.db
